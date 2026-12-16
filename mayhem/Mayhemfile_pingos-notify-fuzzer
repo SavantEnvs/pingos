@@ -1,0 +1,9 @@
+project: savantenvs/pingos
+target: pingos-notify-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pingos-notify-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pingos_notify_fuzzer
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/pingos
+target: pingos-ts-publish-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pingos-ts-publish-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pingos_ts_publish_fuzzer
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,6 @@
+GET /hlsm/s.m3u8?session=abc HTTP/1.1
+Host: localhost
+
+GET /hlsm/s-1.ts?session=abc HTTP/1.1
+Host: localhost
+

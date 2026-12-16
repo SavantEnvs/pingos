@@ -1,0 +1,6 @@
+GET /control/drop/publisher?app=live&name=s HTTP/1.1
+Host: localhost
+
+GET /control/record/start?app=live&name=s&rec=r1 HTTP/1.1
+Host: localhost
+

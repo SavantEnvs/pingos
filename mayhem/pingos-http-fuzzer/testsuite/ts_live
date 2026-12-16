@@ -1,0 +1,3 @@
+GET /ts/live/s.ts HTTP/1.1
+Host: localhost
+
